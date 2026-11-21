@@ -1,0 +1,60 @@
+# --- Segredos / variáveis de ambiente ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Build / distribuição
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Testes, cobertura e ferramentas
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# --- LangChain / LLM (dados locais) ---
+.langchain.db
+*.sqlite
+*.sqlite3
+chroma_db/
+.chroma/
+faiss_index/
+*.faiss
+*.pkl
+
+# --- IDEs ---
+.idea/
+.vscode/
+*.swp
+
+# --- Sistema operacional ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+logs/
